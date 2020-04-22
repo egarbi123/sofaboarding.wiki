@@ -6,8 +6,6 @@
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `hosting_ids`     | integer   | not null,                 |
-| `booking_ids`     | integer   | not null,                 |
 | `info`            | text      | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -15,8 +13,6 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `hosting_ids` references `bookings`
-+ `booking_ids` references `bookings`
 
 ## `locations`
 | column name       | data type | details                   |
@@ -26,7 +22,7 @@
 | `photos`          | text      | not null                  |         
 | `calendar`        | text      | not null                  |
 | `info`            | text      | not null                  |
-| `host_id`         | integer   | not null                  |
+| `host_id`         | integer   | not null, foreign_key     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
