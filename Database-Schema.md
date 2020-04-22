@@ -6,13 +6,17 @@
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `info`            | text      | not null, indexed         |
+| `hosting_ids`     | integer   | not null,                 |
+| `booking_ids`     | integer   | not null,                 |
+| `info`            | text      | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ `hosting_ids` references `bookings`
++ `booking_ids` references `bookings`
 
 ## `locations`
 | column name       | data type | details                   |
