@@ -34,8 +34,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `info`            | text      | not null                  |        
-| `reviewer_id`     | integer   | not null                  |
-| `reviewee_id`     | integer   | not null                  |
+| `reviewer_id`     | integer   | not null, foreign key     |
+| `reviewee_id`     | integer   | not null, foreign key     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -49,9 +49,9 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `info`            | text      | not null                  |        
-| `location_id`     | integer   | not null                  |
-| `host_id`         | integer   | not null                  |
-| `guest_id`        | integer   | not null                  |
+| `location_id`     | integer   | not null, foreign key     |
+| `host_id`         | integer   | not null, foreign key     |
+| `guest_id`        | integer   | not null, foreign key     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
