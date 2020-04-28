@@ -1,4 +1,4 @@
-{
+`{
     entities: {
         users: {
             3: {
@@ -64,4 +64,4 @@
         booking: ["Date cannot be blank"]
     },
     session: { currentUserId: 8 }
-}
+}`
