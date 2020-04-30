@@ -25,7 +25,7 @@
 | `bio_teach`       | text      | null ok                   |
 | `countries_visited`| text     | null ok                   |
 | `countries_lived` | text      | null ok                   |
-| `acceptance_rate` | string    | not null                  |
+| `acceptance_rate` | string    | null ok                   |
 | `ver_payment`     | boolean   | not null                  |
 | `ver_phone`       | boolean   | not null                  |
 | `ver_id`          | boolean   | not null                  |
