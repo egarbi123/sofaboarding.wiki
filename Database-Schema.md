@@ -7,9 +7,9 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `host_status`     | boolean   | not null                  |
-| `age`             | integer   | not null                  |
-| `gender`          | string    | not null                  |
-| `city`            | string    | not null                  |
+| `age`             | integer   | null ok                   |
+| `gender`          | string    | null ok                   |
+| `city`            | string    | null ok                   |
 | `address`         | string    | null ok                   |
 | `languages_list`  | text      | null ok                   |
 | `occupation`      | string    | null ok                   |
